@@ -15,6 +15,6 @@ jobs:
           # Pinned to the module's Go version: a floating "stable" can outrun
           # the pinned golangci-lint's typechecker (Go 1.27 broke v2.12.2).
           go-version-file: go.mod
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2
